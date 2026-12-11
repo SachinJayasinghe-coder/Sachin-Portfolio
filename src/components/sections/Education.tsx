@@ -1,4 +1,3 @@
-
 const academicJourney = [
   {
     number: "01",
@@ -19,6 +18,7 @@ const academicJourney = [
     status: "COMPLETED",
     highlight: "2As + 1B",
     highlightLabel: "EXAMINATION RESULTS",
+    zScore: "2.0205",
   },
   {
     number: "03",
@@ -142,6 +142,13 @@ export default function Education() {
               <div className="education-result">
                 <strong>{item.highlight}</strong>
                 <span>{item.highlightLabel}</span>
+
+                {item.zScore && (
+                  <div className="education-zscore">
+                    <span>Z-SCORE</span>
+                    <strong>{item.zScore}</strong>
+                  </div>
+                )}
               </div>
             </article>
           ))}
