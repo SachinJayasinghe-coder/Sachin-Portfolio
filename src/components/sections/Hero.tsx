@@ -40,7 +40,7 @@ export default function Hero() {
               Let's Connect
             </a>
 
-            <a href="/documents/Sachin_Jayasinghe_CV.pdf" download className="hero-btn-outline">
+            <a href="/documents/Sachin_Jayasinghe_cv.pdf" download className="hero-btn-outline">
               Download CV ↓
             </a>
           </div>
