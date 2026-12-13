@@ -34,7 +34,6 @@ export default function Hero() {
           <div className="hero-buttons">
             <a href="#projects" className="hero-btn-primary">
               Explore My Projects
-              <span>↗</span>
             </a>
 
             <a href="#contact" className="hero-btn-outline">
@@ -52,7 +51,7 @@ export default function Hero() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn <span>↗</span>
+              LinkedIn
             </a>
 
             <a
@@ -60,7 +59,7 @@ export default function Hero() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              GitHub <span>↗</span>
+              GitHub
             </a>
           </div>
         </div>

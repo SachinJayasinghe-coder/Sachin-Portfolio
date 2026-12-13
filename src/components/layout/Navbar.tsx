@@ -102,7 +102,6 @@ export default function Navbar() {
             onClick={() => navigateTo("contact")}
           >
             <span>Let's Talk</span>
-            <ArrowUpRight size={17} strokeWidth={2} />
           </a>
         </div>
 

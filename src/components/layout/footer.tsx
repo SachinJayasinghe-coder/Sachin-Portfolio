@@ -42,14 +42,12 @@ export default function Footer() {
                 target="_blank" rel="noopener noreferrer">
                 <Link size={17} />
                 <span>LinkedIn</span>
-                <ArrowUpRight size={13} />
               </a>
 
               <a href="https://github.com/SachinJayasinghe-coder"
                 target="_blank" rel="noopener noreferrer">
                 <GitFork size={17} />
                 <span>GitHub</span>
-                <ArrowUpRight size={13} />
               </a>
             </div>
           </div>
@@ -84,7 +82,6 @@ export default function Footer() {
                 <small>WHATSAPP</small>
                 <strong>077 878 6639</strong>
               </span>
-              <ArrowUpRight size={15} />
             </a>
 
             <a
@@ -96,7 +93,6 @@ export default function Footer() {
                 <small>PHONE</small>
                 <strong>077 878 6639</strong>
               </span>
-              <ArrowUpRight size={15} />
             </a>
             <a
               href="mailto:sachincjayasinghe@gmail.om"
@@ -107,7 +103,6 @@ export default function Footer() {
                 <small>EMAIL</small>
                 <strong>sachincjayasinghe@gmail.com</strong>
               </span>
-              <ArrowUpRight size={15} />
             </a>
           </div>
         </div>
@@ -119,7 +114,6 @@ export default function Footer() {
 
           <a href="#home" className="footer-back-top">
             BACK TO TOP
-            <ArrowUp size={15} />
           </a>
         </div>
 

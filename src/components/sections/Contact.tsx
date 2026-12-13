@@ -77,7 +77,6 @@ export default function Contact() {
                   rel="noopener noreferrer"
                 >
                   Connect with me
-                  <ArrowUpRight size={14} />
                 </a>
               </div>
             </div>
@@ -93,18 +92,6 @@ export default function Contact() {
             </div>
           </div>
         </div>
-
-        <div className="contact-bottom">
-          <div>
-            <span className="contact-bottom-dot"></span>
-            OPEN TO OPPORTUNITIES
-          </div>
-
-          <a href="#home" className="back-to-top">
-            BACK TO TOP <ArrowUpRight size={15} />
-          </a>
-        </div>
-
       </div>
     </section>
   );

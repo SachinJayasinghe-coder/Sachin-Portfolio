@@ -84,7 +84,7 @@ export default function Leadership() {
         {/* ROTARACT */}
         <div className="leadership-rotaract">
           <div className="leadership-block-intro">
-            <span className="leadership-index">01 / COMMUNITY</span>
+            <span className="leadership-index">01 / COMMUNITY PROJECTS</span>
             <span className="leadership-organization">
               {leadershipData.rotaract.organization}
             </span>
@@ -108,8 +108,6 @@ export default function Leadership() {
                   <h4>{activity.event}</h4>
                   <p>{activity.detail}</p>
                 </div>
-
-                <span className="activity-arrow">↗</span>
               </div>
             ))}
           </div>
@@ -119,14 +117,12 @@ export default function Leadership() {
         <div className="leadership-isaca">
           <div className="isaca-header">
             <div>
-              <span className="leadership-index">02 / PROFESSIONAL DEVELOPMENT</span>
+              <span className="leadership-index">02 / TEHNOLOGICAL ENTHUSIASM</span>
               <span className="leadership-organization">
                 {leadershipData.isaca.organization}
               </span>
               <h3>{leadershipData.isaca.title}</h3>
             </div>
-
-            <div className="isaca-symbol">I</div>
           </div>
 
           <div className="isaca-timeline">
@@ -171,7 +167,7 @@ export default function Leadership() {
           <div className="cricket-main">
             <span className="leadership-index">03 / SPORTS</span>
             <span className="leadership-organization">
-              COMPETITIVE CRICKET
+              CRICKET
             </span>
 
             <h3>{leadershipData.cricket.title}</h3>

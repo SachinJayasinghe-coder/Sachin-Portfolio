@@ -145,7 +145,7 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="project-link"
                   >
-                    GitHub <span>↗</span>
+                    GitHub
                   </a>
                 ) : (
                   <span className="project-link-placeholder">
@@ -160,7 +160,7 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="project-website-link"
                   >
-                    Visit Website <span>↗</span>
+                    Visit Website
                   </a>
                 )}
               </div>

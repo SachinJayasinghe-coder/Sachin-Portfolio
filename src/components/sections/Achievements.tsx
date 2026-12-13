@@ -70,8 +70,6 @@ export default function Achievements() {
 
                 <p>{achievement.description}</p>
               </div>
-
-              <div className="achievement-arrow">↗</div>
             </article>
           ))}
         </div>
